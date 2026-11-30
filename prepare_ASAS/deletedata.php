@@ -8,6 +8,5 @@ $hapus = "delete from prp where NO='$_GET[pilno]'";
 
 if($simpandata = mysqli_query($conn, $hapus)) {
     echo "data berhasil diapus lol";
-} else {
+} else 
     echo "data blum diapus cek lagi";
-}

@@ -33,3 +33,5 @@ while($tampilandata = mysqli_fetch_array($datasimpan)){
 ?>
 
 </table>
+
+<a href=inputdata.php>nambahini data lagi</a>
