@@ -11,10 +11,14 @@ $nama = $_GET['nama'];
 $email = $_GET['email'];
 $kelas = $_GET['kelas'];
 $file = $_GET['file'];
+$tmp_name = $_FILES['file']['tmp_name'];
+$nm = basename($_FILES['file']['name']);
 
-if(isset($_GET['nama']) and isset($_GET["email"]) and isset($_GET['kelas']) and isset($_GET['file'])){
+if(isset($_GET['nama']) and isset($_GET['email']) and isset($_GET['kelas']) and isset($_GET['file'])){
     if(($_GET['nama']) and ($_GET['email']) and ($_GET['kelas']) and ($_GET['file'])) {
         $ins = "insert into prp (NAMA, EMAIL, KELAS, FOTO) values ('$nama', '$email', '$kelas', '$file')"; 
+
+         move_uploaded_file($tmp_name, "uploads/". $nm);
 
         //validasi keberhasilan
         if(mysqli_query($conn, $ins)) {
@@ -25,7 +29,7 @@ if(isset($_GET['nama']) and isset($_GET["email"]) and isset($_GET['kelas']) and 
             echo $file;
 
             echo "<a href=nampilin_isi.php>Lihat isi data</a> 
-                  <a href=inputdata.php>Nambahin data lagi</a>"
+                  <a href=inputdata.php>Nambahin data lagi</a>";
 
         } else echo "gagal masukin";
 

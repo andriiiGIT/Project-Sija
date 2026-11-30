@@ -34,8 +34,10 @@ if ($_SERVER["REQUEST_METHOD"] == "GET") {
         <br><br>
         Email : <input type="text" name="email"> <?php echo $emailER ?>
         <span>*</span>
+        <br><br>
         Kelas : <input type="text" name="kelas"> <?php echo $kelasER ?>
         <span>*</span>
+        <br><br>
         Pass Photo : <input type="file" name="file" id="file"> <?php echo $fileER ?>
         <span>*</span>
         <br><br>
