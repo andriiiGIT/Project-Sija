@@ -6,3 +6,5 @@
         <td> <?php include "tampil_modify.php" ?></td>
     </tr>
 </table>
+<br>
+<a href="tambah_database.php">Kembali Kepengisian Data</a>

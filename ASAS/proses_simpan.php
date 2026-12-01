@@ -3,7 +3,7 @@ include "koneksi.php";
 
 function cek_data($kode, $nis, $nama, $tahun) {
     if ($kode == "" || $nis == "" || $nama == "" || $tahun == "") {
-        echo "data harus diisi semua  <a href='COBAtambah_database.php'>Kembali</a>";
+        echo "data harus diisi semua  <a href='tambah_database.php'>Kembali</a>";
         exit;
     }
 }
@@ -41,7 +41,7 @@ if (mysqli_query($conn, $insrt)) {
     echo $kompetensi . "<br>" ;
     echo $nama_file . "<br>" ;
     echo "<a href='main.php'>Lihat di Main</a>  ";
-    echo "<a href='tambah_database'>isi data lagi</a>"
+    echo "<a href='tambah_database.php'>isi data lagi</a>";
 } else {
     echo "gagal simpan: " . mysqli_error($conn);
 }
